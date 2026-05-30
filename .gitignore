@@ -1,9 +1,2 @@
-checkpoints/
-results/
-logs/
 __pycache__/
 .ipynb_checkpoints/
-*.pth
-*.pt
-*.zip
-.DS_Store

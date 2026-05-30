@@ -1,0 +1,36 @@
+Pixel Accuracy: 0.8890
+Mean IoU: 0.3877
+
+Per-class IoU:
+  Animal: 0.0000
+  Archway: 0.0730
+  Bicyclist: 0.5630
+  Bridge: 0.5669
+  Building: 0.8099
+  Car: 0.6778
+  CartLuggagePram: 0.0065
+  Child: 0.2688
+  Column_Pole: 0.2796
+  Fence: 0.5234
+  LaneMkgsDriv: 0.4695
+  LaneMkgsNonDriv: 0.0000
+  Misc_Text: 0.1966
+  MotorcycleScooter: 0.0071
+  OtherMoving: 0.4144
+  ParkingBlock: 0.4647
+  Pedestrian: 0.4154
+  Road: 0.8844
+  RoadShoulder: 0.3288
+  Sidewalk: 0.7853
+  SignSymbol: 0.3829
+  Sky: 0.9095
+  SUVPickupTruck: 0.1664
+  TrafficCone: 0.0000
+  TrafficLight: 0.5643
+  Train: nan
+  Tree: 0.7441
+  Truck_Bus: 0.1081
+  Tunnel: nan
+  VegetationMisc: 0.4584
+  Void: 0.0000
+  Wall: 0.5622
